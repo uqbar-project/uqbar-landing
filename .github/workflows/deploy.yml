@@ -27,4 +27,7 @@ jobs:
         env:
           CI: "false"
       - name: Publish to gh-pages
-        run: ./node_modules/.bin/gh-pages -d build
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ./node_modules/.bin/gh-pages -d build
