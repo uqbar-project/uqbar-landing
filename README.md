@@ -19,7 +19,8 @@ See the section about [running tests](https://facebook.github.io/create-react-ap
 
 ### `yarn deploy`
 
-This command builds and deploys the app to `gh-pages`. GitHub Actions also deploys every push to the `master` branch automatically.
+This command wil deploy the current branch to gh-pages.
+It is not necessary to run this script locally, as our CI/CD pipeline will deploy automatically any push to the `master` branch.
 
 ### `yarn build`
 
